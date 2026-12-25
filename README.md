@@ -4,9 +4,10 @@ The `ly` build tool uses this library to read project manifests. You can
 also use it directly with the Lyric compiler. The [construction chapter](book/01-summary.md)
 explains how to build the reader and writer and try the summary client.
 
-Place `lyric-json` and `lyric-utf8` side by side. The [manifest](lyric.json)
-points `ly` to the editable UTF-8 project at `../lyric-utf8`. The compiler
-commands below use its source directory, `../lyric-utf8/utf8`, instead.
+The [manifest](lyric.json) asks `ly` to fetch [UTF-8 v0.1.0](https://github.com/lyric-lang-org/lyric-utf8/tree/v0.1.0).
+An application using JSON through `ly` need not declare UTF-8 itself.
+For the direct compiler and grader commands below, place `lyric-json` and
+`lyric-utf8` side by side. Those commands use `../lyric-utf8/utf8`.
 
 ## First experiment: summarize a document
 
