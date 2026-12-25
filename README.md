@@ -1,8 +1,12 @@
 # JSON for Lyric
 
-Our first independently distributed Lyric library. Its first customer will be
-`ly`, the package manager. A second customer should need to know nothing about
-package management to read or write a JSON document.
+The `ly` build tool uses this library to read project manifests. You can
+also use it directly with the Lyric compiler. The [construction chapter](book/01-summary.md)
+explains how to build the reader and writer and try the summary client.
+
+Place `lyric-json` and `lyric-utf8` side by side. The [manifest](lyric.json)
+points `ly` to the editable UTF-8 project at `../lyric-utf8`. The compiler
+commands below use its source directory, `../lyric-utf8/utf8`, instead.
 
 ## First experiment: summarize a document
 
@@ -75,3 +79,7 @@ The ownership test also imports the same tree as `unicode` and calls
 `utf8.validate`: the local import name does not rename the package. Each
 project resolves `common` in its own root. No search path, downloads or
 version selection are involved. See [guidance](GUIDANCE.md).
+
+## License
+
+[Apache License, Version 2.0](LICENSE).
